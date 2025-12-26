@@ -1,0 +1,62 @@
+name: depresence_app
+description: "A new Flutter project."
+publish_to: 'none' 
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.1.0 <4.0.0' # مدى أوسع وأكثر أماناً
+
+# --- (1) كل المكتبات التي يحتاجها التطبيق ليعمل ---
+dependencies:
+  flutter:
+    sdk: flutter
+    
+  provider: ^6.0.5   
+  
+  # مكتبات أساسية أضفناها سابقاً
+  cupertino_icons: ^1.0.8
+  camera: ^0.11.3
+  intl: ^0.20.2
+  flutter_svg: ^2.0.10+1
+  
+  # مكتبات تحويل الصوت إلى نص والتحكم في الأذونات (بالإصدار الصحيح)
+  speech_to_text: ^7.3.0
+
+  permission_handler: ^12.0.1
+
+
+# --- (2) مكتبات خاصة بمرحلة التطوير والاختبار فقط ---
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+   
+  
+  flutter_lints: ^6.0.0
+
+
+# --- (3) القسم الخاص بفلاتر (الأصول والخطوط) ---
+# كل شيء هنا يجب أن يكون مزاحاً بمسافتين
+flutter:
+
+  # هذا السطر يجب أن يكون هنا
+  uses-material-design: true
+
+  # قائمة بكل الأصول (الصور والأيقونات)
+  assets:
+    - assets/images/
+    - assets/fonts/
+
+  # قائمة بكل عائلات الخطوط المستخدمة
+  fonts:
+    - family: Beiruti
+      fonts:
+        - asset: assets/fonts/Beiruti-Regular.ttf
+
+    - family: Just Another Hand
+      fonts:
+        - asset: assets/fonts/JustAnotherHand-Regular.ttf
+
+    - family: Traditional Arabic
+      fonts:
+        - asset: assets/fonts/Traditional Arabic Regular.ttf
