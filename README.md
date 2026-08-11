@@ -8,7 +8,7 @@
 - **Real-time Visualization:** Developed intuitive results visualization to help users understand their assessment outcomes.
 - **Robust Architecture:** Built with clean state management using **Provider**, ensuring efficient data flow and application stability.
 
-## 🛠️ Tech Stack
+##  Tech Stack
 - **Frontend:** Flutter & Dart
 - **State Management:** Provider
 - **API Integration:** REST APIs (Backend connectivity)
